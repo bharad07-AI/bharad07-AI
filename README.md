@@ -122,7 +122,7 @@ class BHARADWAJ_K_S {
 |---|---|
 | 🇬🇧 English | Fluent |
 | 🇮🇳 Tamil | Native |
-| 🇯🇵 **Japanese** | Learning — **JLPT N5** |
+| 🇯🇵 **Japanese** | Completed— **JLPT N5** |
 
 ## 🌱 Currently Learning
 
