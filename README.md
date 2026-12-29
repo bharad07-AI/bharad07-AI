@@ -134,7 +134,7 @@ class BHARADWAJ_K_S {
 
 ## ⚡ Beyond the Code
 
-🚴 Cycling &nbsp;•&nbsp; 🏋️ Fitness &nbsp;•&nbsp; 📚 Reading &nbsp;•&nbsp; 🥋 Karate (Black Belt) &nbsp;•&nbsp; 🇯🇵 Japanese &nbsp;•&nbsp; 💻 Coding
+🚴 Cycling &nbsp;•&nbsp; 🏋️ Fitness &nbsp;•&nbsp; 📚 Reading &nbsp;•&nbsp; 🥋 Karate (Black Belt) &nbsp;•&nbsp; 💻 Coding
 
 ## 📫 Connect With Me
 
